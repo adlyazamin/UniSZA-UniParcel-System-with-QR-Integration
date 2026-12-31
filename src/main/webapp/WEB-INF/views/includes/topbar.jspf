@@ -1,0 +1,12 @@
+<div class="topbar">
+  <div>
+    <h1><c:out value="${pageTitle}"/></h1>
+    <c:if test="${not empty pageSubtitle}"><div class="sub"><c:out value="${pageSubtitle}"/></div></c:if>
+  </div>
+  <div class="topbar-right">
+    <c:if test="${not empty topbarActionText}">
+      <a class="btn btn-sm" href="${ctx}${topbarActionLink}"><c:out value="${topbarActionText}"/></a>
+    </c:if>
+    <span class="avatar" title="${sessionScope.user.displayName}">${sessionScope.user.initials}</span>
+  </div>
+</div>

@@ -1,0 +1,7 @@
+<%-- expects activeTab in page scope: parcels | qr | notices | profile --%>
+<nav class="bottom-nav">
+  <a href="${ctx}/student/dashboard" class="${activeTab == 'parcels' ? 'active' : ''}">Parcels</a>
+  <a href="${ctx}/student/select" class="${activeTab == 'qr' ? 'active' : ''}">QR</a>
+  <a href="${ctx}/notices" class="${activeTab == 'notices' ? 'active' : ''}">Notices</a>
+  <a href="${ctx}/account/password" class="${activeTab == 'profile' ? 'active' : ''}">Profile</a>
+</nav>

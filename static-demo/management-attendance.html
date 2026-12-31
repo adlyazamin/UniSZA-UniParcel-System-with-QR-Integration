@@ -1,0 +1,311 @@
+﻿
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff Attendance | UniParcel</title>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+  <a class="sidebar-brand" href="/uniparcel/management/dashboard">
+    <span class="logo-mark">UP</span>
+    <span><span class="name">UniParcel</span><div class="role">MANAGEMENT PANEL</div></span>
+  </a>
+  <div class="side-divider"></div>
+  <nav class="side-nav">
+    <a href="/uniparcel/management/dashboard" class="">Dashboard</a>
+    <a href="/uniparcel/management/inventory" class="">Inventory</a>
+    <a href="/uniparcel/management/attendance" class="active">Attendance</a>
+    <a href="/uniparcel/management/payroll" class="">Payroll</a>
+    <a href="/uniparcel/management/announcements" class="">Announcements</a>
+    <a href="/uniparcel/management/reports" class="">Reports</a>
+    <a href="/uniparcel/management/users" class="">User Accounts</a>
+    <a href="/uniparcel/notices" class="">Notices</a>
+  </nav>
+  <div class="sidebar-bottom">
+    <div class="sidebar-links">
+      <a href="/uniparcel/account/password">Change Password</a>
+      <a href="/uniparcel/logout">Log Out</a>
+    </div>
+    <div class="side-user">
+      <span class="avatar">AA</span>
+      <div><div class="name">Adly Azamin</div><div class="role">UniParcel Management</div></div>
+    </div>
+  </div>
+</aside>
+
+  <div class="main">
+    <div class="topbar">
+  <div>
+    <h1>Staff Attendance</h1>
+    <div class="sub">Daily attendance and overtime records</div>
+  </div>
+  <div class="topbar-right">
+    
+    <span class="avatar" title="Adly Azamin">AA</span>
+  </div>
+</div>
+
+    <div class="content">
+      
+
+
+
+
+
+      <div class="card card-pad mb-2">
+        <div class="flex-between flex-wrap">
+          <form method="get" action="/uniparcel/management/attendance" class="search-row">
+            <div class="form-group">
+              <label for="month">Month</label>
+              <input type="month" id="month" name="month" value="2026-12">
+            </div>
+            <button type="submit" class="btn">View Month</button>
+          </form>
+          <div class="flex">
+            <span class="audience-badge">December 2026</span>
+            <span class="small muted">12 record(s)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-4 mb-2">
+        <div class="stat-card"><div class="label">Present</div><div class="value">9</div><div class="sub">Records in December 2026</div></div>
+        <div class="stat-card"><div class="label">Late</div><div class="value">2</div><div class="sub">Late arrivals recorded</div></div>
+        <div class="stat-card"><div class="label">Absent / leave</div><div class="value">1</div><div class="sub">0 approved leave</div></div>
+        <div class="stat-card"><div class="label">Overtime</div><div class="value accent">13.11 h</div><div class="sub">Total hours above 8 per day</div></div>
+      </div>
+
+      <div class="grid grid-side-main">
+        <div class="card card-pad">
+          <h2 class="card-title">Record attendance</h2>
+          
+          <form method="post" action="/uniparcel/management/attendance">
+            <div class="form-group">
+              <label for="staffId">Staff member</label>
+              <select id="staffId" name="staffId" required>
+                <option value="">Select staff</option>
+                
+                  <option value="1" >Ahmad Firdaus - Counter Staff</option>
+                
+                  <option value="6" >Aisyah Rahman - Counter Staff</option>
+                
+                  <option value="5" >Farid Iskandar - Parcel Handler</option>
+                
+                  <option value="3" >Mohd Hafiz - Senior Counter Staff</option>
+                
+                  <option value="2" >Nurul Huda - Counter Staff</option>
+                
+                  <option value="4" >Siti Mariam - Counter Staff</option>
+                
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="workDate">Work date</label>
+              <input type="date" id="workDate" name="workDate" value="2026-12-30" required>
+            </div>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="clockIn">Clock in</label>
+                <input type="time" id="clockIn" name="clockIn" value="">
+              </div>
+              <div class="form-group">
+                <label for="clockOut">Clock out</label>
+                <input type="time" id="clockOut" name="clockOut" value="">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="attendanceStatus">Status</label>
+              <select id="attendanceStatus" name="status" required>
+                <option value="PRESENT" selected>Present</option>
+                <option value="LATE" >Late</option>
+                <option value="ABSENT" >Absent</option>
+                <option value="LEAVE" >Approved leave</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="notes">Notes</label>
+              <input type="text" id="notes" name="notes" value="" placeholder="Optional">
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn">Save Attendance</button>
+              
+            </div>
+          </form>
+          <div class="help mt-2">Overtime is calculated automatically from the clock-in and clock-out times using 8 standard hours per day.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-pad" style="padding-bottom:0;">
+            <div class="card-head"><div><h2 class="card-title">Attendance records - December 2026</h2><div class="card-sub">Latest records first</div></div></div>
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Staff</th><th>Date</th><th>Clock in</th><th>Clock out</th><th>Status</th><th>Overtime</th><th>Recorded by</th><th>Action</th></tr></thead>
+              <tbody>
+              
+                
+                
+                  
+                    <tr>
+                      <td class="strong">Ahmad Firdaus</td>
+                      <td class="muted">29 Dec 2026</td>
+                      <td>08:00 AM</td>
+                      <td>05:00 PM</td>
+                      <td><span class="status status-present">PRESENT</span></td>
+                      <td>1.00 h</td>
+                      <td class="muted">Adly Azamin</td>
+                      <td><a class="btn btn-sm btn-secondary" href="/uniparcel/management/attendance?month=2026-12&edit=7">Edit</a></td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="strong">Aisyah Rahman</td>
+                      <td class="muted">29 Dec 2026</td>
+                      <td>08:00 AM</td>
+                      <td>05:00 PM</td>
+                      <td><span class="status status-present">PRESENT</span></td>
+                      <td>1.00 h</td>
+                      <td class="muted">Adly Azamin</td>
+                      <td><a class="btn btn-sm btn-secondary" href="/uniparcel/management/attendance?month=2026-12&edit=12">Edit</a></td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="strong">Farid Iskandar</td>
+                      <td class="muted">29 Dec 2026</td>
+                      <td>08:00 AM</td>
+                      <td>05:00 PM</td>
+                      <td><span class="status status-present">PRESENT</span></td>
+                      <td>1.00 h</td>
+                      <td class="muted">Adly Azamin</td>
+                      <td><a class="btn btn-sm btn-secondary" href="/uniparcel/management/attendance?month=2026-12&edit=11">Edit</a></td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="strong">Mohd Hafiz</td>
+                      <td class="muted">29 Dec 2026</td>
+                      <td>08:22 AM</td>
+                      <td>05:00 PM</td>
+                      <td><span class="status status-late">LATE</span></td>
+                      <td>0.63 h</td>
+                      <td class="muted">Adly Azamin</td>
+                      <td><a class="btn btn-sm btn-secondary" href="/uniparcel/management/attendance?month=2026-12&edit=9">Edit</a></td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="strong">Nurul Huda</td>
+                      <td class="muted">29 Dec 2026</td>
+                      <td>08:04 AM</td>
+                      <td>05:00 PM</td>
+                      <td><span class="status status-present">PRESENT</span></td>
+                      <td>0.93 h</td>
+                      <td class="muted">Adly Azamin</td>
+                      <td><a class="btn btn-sm btn-secondary" href="/uniparcel/management/attendance?month=2026-12&edit=8">Edit</a></td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="strong">Siti Mariam</td>
+                      <td class="muted">29 Dec 2026</td>
+                      <td>08:01 AM</td>
+                      <td>06:30 PM</td>
+                      <td><span class="status status-present">PRESENT</span></td>
+                      <td>2.48 h</td>
+                      <td class="muted">Adly Azamin</td>
+                      <td><a class="btn btn-sm btn-secondary" href="/uniparcel/management/attendance?month=2026-12&edit=10">Edit</a></td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="strong">Ahmad Firdaus</td>
+                      <td class="muted">27 Dec 2026</td>
+                      <td>08:00 AM</td>
+                      <td>05:02 PM</td>
+                      <td><span class="status status-present">PRESENT</span></td>
+                      <td>1.03 h</td>
+                      <td class="muted">Adly Azamin</td>
+                      <td><a class="btn btn-sm btn-secondary" href="/uniparcel/management/attendance?month=2026-12&edit=1">Edit</a></td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="strong">Aisyah Rahman</td>
+                      <td class="muted">27 Dec 2026</td>
+                      <td>-</td>
+                      <td>-</td>
+                      <td><span class="status status-absent">ABSENT</span></td>
+                      <td>0.00 h</td>
+                      <td class="muted">Adly Azamin</td>
+                      <td><a class="btn btn-sm btn-secondary" href="/uniparcel/management/attendance?month=2026-12&edit=6">Edit</a></td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="strong">Farid Iskandar</td>
+                      <td class="muted">27 Dec 2026</td>
+                      <td>08:00 AM</td>
+                      <td>05:00 PM</td>
+                      <td><span class="status status-present">PRESENT</span></td>
+                      <td>1.00 h</td>
+                      <td class="muted">Adly Azamin</td>
+                      <td><a class="btn btn-sm btn-secondary" href="/uniparcel/management/attendance?month=2026-12&edit=5">Edit</a></td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="strong">Mohd Hafiz</td>
+                      <td class="muted">27 Dec 2026</td>
+                      <td>08:22 AM</td>
+                      <td>05:00 PM</td>
+                      <td><span class="status status-late">LATE</span></td>
+                      <td>0.63 h</td>
+                      <td class="muted">Adly Azamin</td>
+                      <td><a class="btn btn-sm btn-secondary" href="/uniparcel/management/attendance?month=2026-12&edit=3">Edit</a></td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="strong">Nurul Huda</td>
+                      <td class="muted">27 Dec 2026</td>
+                      <td>08:04 AM</td>
+                      <td>05:00 PM</td>
+                      <td><span class="status status-present">PRESENT</span></td>
+                      <td>0.93 h</td>
+                      <td class="muted">Adly Azamin</td>
+                      <td><a class="btn btn-sm btn-secondary" href="/uniparcel/management/attendance?month=2026-12&edit=2">Edit</a></td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="strong">Siti Mariam</td>
+                      <td class="muted">27 Dec 2026</td>
+                      <td>08:01 AM</td>
+                      <td>06:30 PM</td>
+                      <td><span class="status status-present">PRESENT</span></td>
+                      <td>2.48 h</td>
+                      <td class="muted">Adly Azamin</td>
+                      <td><a class="btn btn-sm btn-secondary" href="/uniparcel/management/attendance?month=2026-12&edit=4">Edit</a></td>
+                    </tr>
+                  
+                
+              
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+

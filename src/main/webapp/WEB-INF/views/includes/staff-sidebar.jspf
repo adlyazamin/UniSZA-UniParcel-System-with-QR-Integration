@@ -1,0 +1,24 @@
+<aside class="sidebar">
+  <a class="sidebar-brand" href="${ctx}/staff/dashboard">
+    <span class="logo-mark">UP</span>
+    <span><span class="name">UniParcel</span><div class="role">STAFF PANEL</div></span>
+  </a>
+  <div class="side-divider"></div>
+  <nav class="side-nav">
+    <a href="${ctx}/staff/dashboard" class="${activeMenu == 'dashboard' ? 'active' : ''}">Dashboard</a>
+    <a href="${ctx}/staff/parcels/new" class="${activeMenu == 'register' ? 'active' : ''}">Register Parcel</a>
+    <a href="${ctx}/staff/scan" class="${activeMenu == 'scan' ? 'active' : ''}">Scan QR</a>
+    <a href="${ctx}/staff/lookup" class="${activeMenu == 'lookup' ? 'active' : ''}">Location Lookup</a>
+    <a href="${ctx}/notices" class="${activeMenu == 'notices' ? 'active' : ''}">Announcements</a>
+  </nav>
+  <div class="sidebar-bottom">
+    <div class="sidebar-links">
+      <a href="${ctx}/account/password">Change Password</a>
+      <a href="${ctx}/logout">Log Out</a>
+    </div>
+    <div class="side-user">
+      <span class="avatar">${sessionScope.user.initials}</span>
+      <div><div class="name"><c:out value="${sessionScope.user.displayName}"/></div><div class="role">UniParcel Staff</div></div>
+    </div>
+  </div>
+</aside>

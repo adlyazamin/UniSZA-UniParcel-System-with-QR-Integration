@@ -1,0 +1,12 @@
+<c:if test="${not empty flashSuccess}">
+  <div class="alert alert-success"><c:out value="${flashSuccess}"/></div>
+</c:if>
+<c:if test="${not empty flashError}">
+  <div class="alert alert-error"><c:out value="${flashError}"/></div>
+</c:if>
+<c:if test="${not empty error}">
+  <div class="alert alert-error"><c:out value="${error}"/></div>
+</c:if>
+<c:if test="${not empty info}">
+  <div class="alert alert-info"><c:out value="${info}"/></div>
+</c:if>

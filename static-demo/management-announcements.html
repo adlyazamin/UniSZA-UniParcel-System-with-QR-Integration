@@ -1,0 +1,194 @@
+﻿
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Announcements | UniParcel</title>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+  <a class="sidebar-brand" href="/uniparcel/management/dashboard">
+    <span class="logo-mark">UP</span>
+    <span><span class="name">UniParcel</span><div class="role">MANAGEMENT PANEL</div></span>
+  </a>
+  <div class="side-divider"></div>
+  <nav class="side-nav">
+    <a href="/uniparcel/management/dashboard" class="">Dashboard</a>
+    <a href="/uniparcel/management/inventory" class="">Inventory</a>
+    <a href="/uniparcel/management/attendance" class="">Attendance</a>
+    <a href="/uniparcel/management/payroll" class="">Payroll</a>
+    <a href="/uniparcel/management/announcements" class="active">Announcements</a>
+    <a href="/uniparcel/management/reports" class="">Reports</a>
+    <a href="/uniparcel/management/users" class="">User Accounts</a>
+    <a href="/uniparcel/notices" class="">Notices</a>
+  </nav>
+  <div class="sidebar-bottom">
+    <div class="sidebar-links">
+      <a href="/uniparcel/account/password">Change Password</a>
+      <a href="/uniparcel/logout">Log Out</a>
+    </div>
+    <div class="side-user">
+      <span class="avatar">AA</span>
+      <div><div class="name">Adly Azamin</div><div class="role">UniParcel Management</div></div>
+    </div>
+  </div>
+</aside>
+
+  <div class="main">
+    <div class="topbar">
+  <div>
+    <h1>Announcements</h1>
+    <div class="sub">Post updates for students and staff</div>
+  </div>
+  <div class="topbar-right">
+    
+    <span class="avatar" title="Adly Azamin">AA</span>
+  </div>
+</div>
+
+    <div class="content">
+      
+
+
+
+
+      <div class="grid grid-side-main">
+        <div class="card card-pad">
+          <h2 class="card-title">Create announcement</h2>
+          <p class="small muted">Published announcements appear on the dashboard of the selected audience.</p>
+          <form method="post" action="/uniparcel/management/announcements">
+            <input type="hidden" name="action" value="save">
+            <input type="hidden" name="announcementId" value="0">
+            <div class="form-group">
+              <label for="annTitle">Title</label>
+              <input type="text" id="annTitle" name="title" value="" placeholder="Example: UniParcel closes at 4:30 PM on Friday" required>
+            </div>
+            <div class="form-group">
+              <label for="audience">Audience</label>
+              <select id="audience" name="audience" required>
+                <option value="ALL" selected>All users</option>
+                <option value="STUDENTS" >Students</option>
+                <option value="STAFF" >Staff</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="annContent">Message</label>
+              <textarea id="annContent" name="content" required style="min-height:140px;" placeholder="Write a clear message with the date, time and any action needed."></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn" name="status" value="PUBLISHED">Publish Announcement</button>
+              <button type="submit" class="btn btn-secondary" name="status" value="DRAFT">Save as Draft</button>
+            </div>
+            
+          </form>
+        </div>
+
+        <div class="card card-pad">
+          <div class="card-head"><div><h2 class="card-title">Announcement history (4)</h2><div class="card-sub">Published, draft and archived notices</div></div></div>
+          
+            
+            
+              
+                <div class="announcement-item">
+                  <div class="flex-between">
+                    <span class="audience-badge">All users</span>
+                    <span class="status status-published">PUBLISHED</span>
+                  </div>
+                  <h4 style="margin-top:8px;">UniParcel closes at 4:30 PM on Friday</h4>
+                  <div class="meta">26 Dec 2026, 09:00 AM &middot; by Adly Azamin</div>
+                  <p>The counter will close early for a staff briefing. Please collect your parcels before 4:00 PM.</p>
+                  <div class="flex">
+                    <a class="link-btn" href="/uniparcel/management/announcements?edit=1">Edit</a>
+                    
+                      <form class="inline-form" method="post" action="/uniparcel/management/announcements" onsubmit="return confirm('Archive this announcement?');">
+                        <input type="hidden" name="action" value="archive">
+                        <input type="hidden" name="announcementId" value="1">
+                        <button type="submit" class="link-btn link-muted">Archive</button>
+                      </form>
+                    
+                  </div>
+                </div>
+              
+                <div class="announcement-item">
+                  <div class="flex-between">
+                    <span class="audience-badge">Students</span>
+                    <span class="status status-published">PUBLISHED</span>
+                  </div>
+                  <h4 style="margin-top:8px;">Collection counter closed on public holiday</h4>
+                  <div class="meta">22 Dec 2026, 08:30 AM &middot; by Adly Azamin</div>
+                  <p>UniParcel will be closed on 25 December. Normal collection hours resume on 26 December.</p>
+                  <div class="flex">
+                    <a class="link-btn" href="/uniparcel/management/announcements?edit=2">Edit</a>
+                    
+                      <form class="inline-form" method="post" action="/uniparcel/management/announcements" onsubmit="return confirm('Archive this announcement?');">
+                        <input type="hidden" name="action" value="archive">
+                        <input type="hidden" name="announcementId" value="2">
+                        <button type="submit" class="link-btn link-muted">Archive</button>
+                      </form>
+                    
+                  </div>
+                </div>
+              
+                <div class="announcement-item">
+                  <div class="flex-between">
+                    <span class="audience-badge">Staff</span>
+                    <span class="status status-published">PUBLISHED</span>
+                  </div>
+                  <h4 style="margin-top:8px;">QR scanner SOP refresher for staff</h4>
+                  <div class="meta">19 Dec 2026, 02:00 PM &middot; by Adly Azamin</div>
+                  <p>Please review the updated steps for scanning QR codes and confirming parcel handover.</p>
+                  <div class="flex">
+                    <a class="link-btn" href="/uniparcel/management/announcements?edit=3">Edit</a>
+                    
+                      <form class="inline-form" method="post" action="/uniparcel/management/announcements" onsubmit="return confirm('Archive this announcement?');">
+                        <input type="hidden" name="action" value="archive">
+                        <input type="hidden" name="announcementId" value="3">
+                        <button type="submit" class="link-btn link-muted">Archive</button>
+                      </form>
+                    
+                  </div>
+                </div>
+              
+                <div class="announcement-item">
+                  <div class="flex-between">
+                    <span class="audience-badge">All users</span>
+                    <span class="status status-draft">DRAFT</span>
+                  </div>
+                  <h4 style="margin-top:8px;">Semester break collection hours</h4>
+                  <div class="meta">28 Dec 2026, 11:00 AM &middot; by Adly Azamin</div>
+                  <p>Draft notice: collection hours during the semester break will be announced after the management meeting.</p>
+                  <div class="flex">
+                    <a class="link-btn" href="/uniparcel/management/announcements?edit=4">Edit</a>
+                    
+                      <form class="inline-form" method="post" action="/uniparcel/management/announcements" onsubmit="return confirm('Archive this announcement?');">
+                        <input type="hidden" name="action" value="archive">
+                        <input type="hidden" name="announcementId" value="4">
+                        <button type="submit" class="link-btn link-muted">Archive</button>
+                      </form>
+                    
+                  </div>
+                </div>
+              
+            
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+

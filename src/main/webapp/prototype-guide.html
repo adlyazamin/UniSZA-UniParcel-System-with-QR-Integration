@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UniParcel Prototype - Guide</title>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<div class="auth-wrap" style="max-width:900px;padding-bottom:48px;">
+  <div class="auth-header">
+    <span class="brand"><span class="logo-mark">UP</span><span>UniParcel</span></span>
+    <span class="campus">Prototype guide</span>
+  </div>
+
+  <div class="login-card">
+    <div class="avatar-mark">UP</div>
+    <h1>UniParcel System with QR Integration</h1>
+    <p class="subtitle">JSP, Servlet and HTML prototype for Final Year Project 1. All pages below are live HTML pages served by Tomcat.</p>
+
+    <div class="alert alert-info">
+      Sign in at <a href="login">/login</a>. Every page is rendered from a JSP view and can be edited as normal HTML.
+    </div>
+
+    <h2 class="card-title mt-2">Demo accounts</h2>
+    <div class="demo-box">
+      <div class="demo-grid">
+        <span>Student: <strong>student1 / student123</strong></span>
+        <span>Staff: <strong>staff1 / staff123</strong></span>
+        <span>Student 2: <strong>student2 / student123</strong></span>
+        <span>Management: <strong>manager1 / manager123</strong></span>
+      </div>
+    </div>
+
+    <h2 class="card-title mt-3">Student pages</h2>
+    <div class="mt-1">
+      <a class="pending-item" href="student/dashboard"><div class="title">UI-02 Student Dashboard (My Parcels)</div><div class="link">/student/dashboard</div></a>
+      <a class="pending-item" href="student/select"><div class="title">UI-03 Select Parcels for QR</div><div class="link">/student/select</div></a>
+      <a class="pending-item" href="student/qr"><div class="title">UI-04 Collection QR</div><div class="link">/student/qr</div></a>
+      <a class="pending-item" href="notices"><div class="title">UI-07 Announcements (read only for students and staff)</div><div class="link">/notices</div></a>
+      <a class="pending-item" href="account/password"><div class="title">Change password</div><div class="link">/account/password</div></a>
+    </div>
+
+    <h2 class="card-title mt-3">Staff pages</h2>
+    <div class="mt-1">
+      <a class="pending-item" href="staff/dashboard"><div class="title">UI-05 Staff Dashboard</div><div class="link">/staff/dashboard</div></a>
+      <a class="pending-item" href="staff/parcels/new"><div class="title">Register incoming parcel</div><div class="link">/staff/parcels/new</div></a>
+      <a class="pending-item" href="staff/scan"><div class="title">UI-06 Staff QR Scan and Verify</div><div class="link">/staff/scan (demo code COL-20261227-0042)</div></a>
+      <a class="pending-item" href="staff/lookup"><div class="title">Parcel location lookup</div><div class="link">/staff/lookup</div></a>
+    </div>
+
+    <h2 class="card-title mt-3">Management pages</h2>
+    <div class="mt-1">
+      <a class="pending-item" href="management/dashboard"><div class="title">UI-07 Management Dashboard</div><div class="link">/management/dashboard</div></a>
+      <a class="pending-item" href="management/inventory"><div class="title">UI-08 Parcel Inventory</div><div class="link">/management/inventory</div></a>
+      <a class="pending-item" href="management/attendance"><div class="title">UI-09 Staff Attendance</div><div class="link">/management/attendance</div></a>
+      <a class="pending-item" href="management/payroll"><div class="title">UI-10 Payroll Management</div><div class="link">/management/payroll</div></a>
+      <a class="pending-item" href="management/payroll/salary"><div class="title">Salary details</div><div class="link">/management/payroll/salary</div></a>
+      <a class="pending-item" href="management/announcements"><div class="title">UI-11 Announcements</div><div class="link">/management/announcements</div></a>
+      <a class="pending-item" href="management/reports"><div class="title">UI-12 Reports (with PDF export)</div><div class="link">/management/reports</div></a>
+      <a class="pending-item" href="management/users"><div class="title">User accounts</div><div class="link">/management/users</div></a>
+    </div>
+
+    <h2 class="card-title mt-3">How the prototype is built</h2>
+    <ul class="small muted" style="line-height:1.9;padding-left:18px;">
+      <li>Java Servlet controllers handle every request and enforce the role rules.</li>
+      <li>Service classes hold the business rules (QR collection, payroll, attendance, inventory).</li>
+      <li>DAO classes use JDBC prepared statements against MySQL (UniParcelDB).</li>
+      <li>JSP views render the HTML pages and use the CSS in <code>assets/css/app.css</code>.</li>
+      <li>QR codes are generated with ZXing and can be scanned with the device camera using jsQR, or entered manually.</li>
+    </ul>
+  </div>
+
+  <div class="auth-footer">UniParcel System with QR Integration<br>Final Year Project Prototype</div>
+</div>
+</body>
+</html>

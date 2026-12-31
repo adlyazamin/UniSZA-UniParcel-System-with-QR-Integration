@@ -1,0 +1,96 @@
+﻿
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Location Lookup | UniParcel</title>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+  <a class="sidebar-brand" href="/uniparcel/staff/dashboard">
+    <span class="logo-mark">UP</span>
+    <span><span class="name">UniParcel</span><div class="role">STAFF PANEL</div></span>
+  </a>
+  <div class="side-divider"></div>
+  <nav class="side-nav">
+    <a href="/uniparcel/staff/dashboard" class="">Dashboard</a>
+    <a href="/uniparcel/staff/parcels/new" class="">Register Parcel</a>
+    <a href="/uniparcel/staff/scan" class="">Scan QR</a>
+    <a href="/uniparcel/staff/lookup" class="active">Location Lookup</a>
+    <a href="/uniparcel/notices" class="">Announcements</a>
+  </nav>
+  <div class="sidebar-bottom">
+    <div class="sidebar-links">
+      <a href="/uniparcel/account/password">Change Password</a>
+      <a href="/uniparcel/logout">Log Out</a>
+    </div>
+    <div class="side-user">
+      <span class="avatar">AF</span>
+      <div><div class="name">Ahmad Firdaus</div><div class="role">UniParcel Staff</div></div>
+    </div>
+  </div>
+</aside>
+
+  <div class="main">
+    <div class="topbar">
+  <div>
+    <h1>Location Lookup</h1>
+    <div class="sub">Find where a parcel is stored</div>
+  </div>
+  <div class="topbar-right">
+    
+    <span class="avatar" title="Ahmad Firdaus">AF</span>
+  </div>
+</div>
+
+    <div class="content">
+      <div style="max-width:760px;">
+        
+
+
+
+
+        <div class="card card-pad mb-2">
+          <h2 class="card-title mb-2">Look up parcel location</h2>
+          <form method="get" action="/uniparcel/staff/lookup" class="search-row">
+            <div class="form-group">
+              <label for="tracking">Tracking number</label>
+              <input type="text" id="tracking" name="tracking" value="UP-2401-0891" placeholder="Example: UP-2401-0891" required autofocus>
+            </div>
+            <button type="submit" class="btn">Find Location</button>
+          </form>
+          <div class="help mt-1">Try <strong>UP-2401-0891</strong> or <strong>UP-2401-1002</strong> with the demo data.</div>
+        </div>
+
+        
+          <div class="card card-pad">
+            <div class="flex-between">
+              <div><div class="card-title">UP-2401-0891</div><div class="card-sub">J&amp;T Express &middot; Arrived 26 Dec 2026</div></div>
+              <span class="status status-ready">READY</span>
+            </div>
+            <div class="divider"></div>
+            <div class="grid grid-2">
+              <div class="soft-box"><div class="tiny muted">Student</div><div class="bold">Aina Nabila</div></div>
+              <div class="soft-box"><div class="tiny muted">Storage location</div><div class="bold">Zone A, Shelf 1</div><div class="tiny muted">LOC-A1</div></div>
+            </div>
+            
+            
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+

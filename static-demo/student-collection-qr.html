@@ -1,0 +1,71 @@
+﻿
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collection QR | UniParcel</title>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body class="student-body">
+<div class="phone-shell">
+  <div class="accent-strip"></div>
+  <div class="back-header">
+    <a class="back-btn" href="/uniparcel/student/dashboard">&lt;</a>
+    <h1>Collection QR</h1>
+    <span class="status status-active">Active</span>
+  </div>
+  <main class="mobile-content">
+    
+
+
+
+
+    <div class="qr-card">
+      <span class="status status-active">Waiting for staff scan</span>
+      <div class="instruction">Show this QR code to UniParcel staff to collect your parcels.</div>
+      <img class="qr-image" src="/uniparcel/qr-image?token=COL-20261227-0042" alt="Collection QR code">
+      <div class="qr-reference">COL-20261227-0042</div>
+      <div class="tiny muted" style="margin-top:3px;">Generated 27 Dec 2026, 10:15 AM</div>
+      <div class="divider"></div>
+      <div style="text-align:left;">
+        <div class="small bold mb-1">Included parcels (2)</div>
+        
+          <div class="qr-item">
+            <span class="t">UP-2401-0891</span>
+            <span class="tiny muted">Zone A, Shelf 1</span>
+          </div>
+        
+          <div class="qr-item">
+            <span class="t">UP-2401-0774</span>
+            <span class="tiny muted">Zone B, Shelf 1</span>
+          </div>
+        
+      </div>
+    </div>
+    <div class="qr-note">
+      <strong>Bring your student ID card.</strong><br>
+      Staff will verify your identity and the parcels before releasing them. This QR code expires when collection is completed or when you generate a new one.
+    </div>
+    <a class="btn btn-block mt-2" href="/uniparcel/student/dashboard">Done</a>
+    <a class="btn btn-secondary btn-block mt-1" href="/uniparcel/student/select">Change selected parcels</a>
+    <div class="text-center tiny muted mt-2">QR expires when collection is completed</div>
+  </main>
+  
+<nav class="bottom-nav">
+  <a href="/uniparcel/student/dashboard" class="">Parcels</a>
+  <a href="/uniparcel/student/select" class="active">QR</a>
+  <a href="/uniparcel/notices" class="">Notices</a>
+  <a href="/uniparcel/account/password" class="">Profile</a>
+</nav>
+
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+

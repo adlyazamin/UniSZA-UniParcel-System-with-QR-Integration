@@ -1,0 +1,27 @@
+<aside class="sidebar">
+  <a class="sidebar-brand" href="${ctx}/management/dashboard">
+    <span class="logo-mark">UP</span>
+    <span><span class="name">UniParcel</span><div class="role">MANAGEMENT PANEL</div></span>
+  </a>
+  <div class="side-divider"></div>
+  <nav class="side-nav">
+    <a href="${ctx}/management/dashboard" class="${activeMenu == 'dashboard' ? 'active' : ''}">Dashboard</a>
+    <a href="${ctx}/management/inventory" class="${activeMenu == 'inventory' ? 'active' : ''}">Inventory</a>
+    <a href="${ctx}/management/attendance" class="${activeMenu == 'attendance' ? 'active' : ''}">Attendance</a>
+    <a href="${ctx}/management/payroll" class="${activeMenu == 'payroll' ? 'active' : ''}">Payroll</a>
+    <a href="${ctx}/management/announcements" class="${activeMenu == 'announcements' ? 'active' : ''}">Announcements</a>
+    <a href="${ctx}/management/reports" class="${activeMenu == 'reports' ? 'active' : ''}">Reports</a>
+    <a href="${ctx}/management/users" class="${activeMenu == 'users' ? 'active' : ''}">User Accounts</a>
+    <a href="${ctx}/notices" class="${activeMenu == 'notices' ? 'active' : ''}">Notices</a>
+  </nav>
+  <div class="sidebar-bottom">
+    <div class="sidebar-links">
+      <a href="${ctx}/account/password">Change Password</a>
+      <a href="${ctx}/logout">Log Out</a>
+    </div>
+    <div class="side-user">
+      <span class="avatar">${sessionScope.user.initials}</span>
+      <div><div class="name"><c:out value="${sessionScope.user.displayName}"/></div><div class="role">UniParcel Management</div></div>
+    </div>
+  </div>
+</aside>

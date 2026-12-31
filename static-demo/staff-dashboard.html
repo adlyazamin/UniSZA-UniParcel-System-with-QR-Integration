@@ -1,0 +1,240 @@
+﻿
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff Dashboard | UniParcel</title>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+  <a class="sidebar-brand" href="/uniparcel/staff/dashboard">
+    <span class="logo-mark">UP</span>
+    <span><span class="name">UniParcel</span><div class="role">STAFF PANEL</div></span>
+  </a>
+  <div class="side-divider"></div>
+  <nav class="side-nav">
+    <a href="/uniparcel/staff/dashboard" class="active">Dashboard</a>
+    <a href="/uniparcel/staff/parcels/new" class="">Register Parcel</a>
+    <a href="/uniparcel/staff/scan" class="">Scan QR</a>
+    <a href="/uniparcel/staff/lookup" class="">Location Lookup</a>
+    <a href="/uniparcel/notices" class="">Announcements</a>
+  </nav>
+  <div class="sidebar-bottom">
+    <div class="sidebar-links">
+      <a href="/uniparcel/account/password">Change Password</a>
+      <a href="/uniparcel/logout">Log Out</a>
+    </div>
+    <div class="side-user">
+      <span class="avatar">AF</span>
+      <div><div class="name">Ahmad Firdaus</div><div class="role">UniParcel Staff</div></div>
+    </div>
+  </div>
+</aside>
+
+  <div class="main">
+    <div class="topbar">
+  <div>
+    <h1>Staff Dashboard</h1>
+    <div class="sub">Counter operations at UniParcel</div>
+  </div>
+  <div class="topbar-right">
+    
+      <a class="btn btn-sm" href="/uniparcel/staff/scan">Scan QR</a>
+    
+    <span class="avatar" title="Ahmad Firdaus">AF</span>
+  </div>
+</div>
+
+    <div class="content">
+      
+
+
+
+
+      <div class="grid grid-3 mb-2">
+        <div class="stat-card"><div class="label">Arrived parcels</div><div class="value">3</div><div class="sub">Waiting to be stored or marked Ready</div></div>
+        <div class="stat-card"><div class="label">Ready for collection</div><div class="value accent">3</div><div class="sub">Available for student QR selection</div></div>
+        <div class="stat-card"><div class="label">Collected</div><div class="value">4</div><div class="sub">Verified by QR scan</div></div>
+      </div>
+
+      <div class="grid grid-main-side">
+        <div class="card">
+          <div class="card-pad" style="padding-bottom:0;">
+            <div class="card-head">
+              <div><h2 class="card-title">Recent parcels</h2><div class="card-sub">Latest arrivals across all students</div></div>
+              <a class="small" href="/uniparcel/staff/parcels/new">Register parcel</a>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Tracking</th><th>Student</th><th>Location</th><th>Status</th><th>Action</th></tr></thead>
+              <tbody>
+              
+                
+                
+                  
+                    <tr>
+                      <td><span class="strong">UP-2401-1020</span><div class="tiny muted">DHL eCommerce</div></td>
+                      <td>Nurul Izzati</td>
+                      <td class="muted">Not assigned</td>
+                      <td><span class="status status-arrived">Arrived</span></td>
+                      <td>
+                        
+                          
+                          <span class="tiny muted">Assign location first</span>
+                          
+                        
+                      </td>
+                    </tr>
+                  
+                    <tr>
+                      <td><span class="strong">UP-2401-1011</span><div class="tiny muted">PosLaju</div></td>
+                      <td>Muhammad Irfan</td>
+                      <td class="muted">Zone C, Shelf 1</td>
+                      <td><span class="status status-arrived">Arrived</span></td>
+                      <td>
+                        
+                          
+                            <form class="inline-form" method="post" action="/uniparcel/staff/parcels/status">
+                              <input type="hidden" name="parcelId" value="9">
+                              <input type="hidden" name="action" value="ready">
+                              <button class="btn btn-sm" type="submit">Mark Ready</button>
+                            </form>
+                          
+                          
+                          
+                        
+                      </td>
+                    </tr>
+                  
+                    <tr>
+                      <td><span class="strong">UP-2401-1002</span><div class="tiny muted">J&amp;T Express</div></td>
+                      <td>Tan Wei Ling</td>
+                      <td class="muted">Not assigned</td>
+                      <td><span class="status status-arrived">Arrived</span></td>
+                      <td>
+                        
+                          
+                          <span class="tiny muted">Assign location first</span>
+                          
+                        
+                      </td>
+                    </tr>
+                  
+                    <tr>
+                      <td><span class="strong">UP-2401-0920</span><div class="tiny muted">DHL eCommerce</div></td>
+                      <td>Muhammad Irfan</td>
+                      <td class="muted">Zone C, Shelf 1</td>
+                      <td><span class="status status-ready">Ready</span></td>
+                      <td>
+                        
+                          
+                          
+                          <span class="tiny muted">-</span>
+                        
+                      </td>
+                    </tr>
+                  
+                    <tr>
+                      <td><span class="strong">UP-2401-0774</span><div class="tiny muted">PosLaju</div></td>
+                      <td>Aina Nabila</td>
+                      <td class="muted">Zone B, Shelf 1</td>
+                      <td><span class="status status-ready">Ready</span></td>
+                      <td>
+                        
+                          
+                          
+                          <span class="tiny muted">-</span>
+                        
+                      </td>
+                    </tr>
+                  
+                    <tr>
+                      <td><span class="strong">UP-2401-0891</span><div class="tiny muted">J&amp;T Express</div></td>
+                      <td>Aina Nabila</td>
+                      <td class="muted">Zone A, Shelf 1</td>
+                      <td><span class="status status-ready">Ready</span></td>
+                      <td>
+                        
+                          
+                          
+                          <span class="tiny muted">-</span>
+                        
+                      </td>
+                    </tr>
+                  
+                    <tr>
+                      <td><span class="strong">UP-2401-0733</span><div class="tiny muted">J&amp;T Express</div></td>
+                      <td>Nurul Izzati</td>
+                      <td class="muted">Zone A, Shelf 3</td>
+                      <td><span class="status status-collected">Collected</span></td>
+                      <td>
+                        
+                          
+                          
+                          <span class="tiny muted">-</span>
+                        
+                      </td>
+                    </tr>
+                  
+                    <tr>
+                      <td><span class="strong">UP-2401-0710</span><div class="tiny muted">PosLaju</div></td>
+                      <td>Tan Wei Ling</td>
+                      <td class="muted">Zone B, Shelf 2</td>
+                      <td><span class="status status-collected">Collected</span></td>
+                      <td>
+                        
+                          
+                          
+                          <span class="tiny muted">-</span>
+                        
+                      </td>
+                    </tr>
+                  
+                
+              
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card card-pad">
+          <h2 class="card-title mb-2">Quick actions</h2>
+          <div class="quick-actions">
+            <a class="btn" href="/uniparcel/staff/parcels/new">Register Parcel</a>
+            <a class="btn btn-secondary" href="/uniparcel/staff/scan">Scan QR Code</a>
+            <a class="btn btn-secondary" href="/uniparcel/staff/lookup">Find Parcel Location</a>
+          </div>
+          <div class="divider"></div>
+          <h3 class="card-title mb-1">Counter reminder</h3>
+          <p class="small muted" style="line-height:1.6;">Check the student ID card before confirming every QR collection. A new parcel needs a storage location from Management before it can be marked Ready.</p>
+          <div class="info-box mt-2">
+            <strong>Announcements</strong><br>
+            
+              
+              
+                UniParcel closes at 4:30 PM on Friday
+                <div class="mt-1"><a href="/uniparcel/notices">View all announcements</a></div>
+              
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,332 @@
+﻿
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Accounts | UniParcel</title>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+  <a class="sidebar-brand" href="/uniparcel/management/dashboard">
+    <span class="logo-mark">UP</span>
+    <span><span class="name">UniParcel</span><div class="role">MANAGEMENT PANEL</div></span>
+  </a>
+  <div class="side-divider"></div>
+  <nav class="side-nav">
+    <a href="/uniparcel/management/dashboard" class="">Dashboard</a>
+    <a href="/uniparcel/management/inventory" class="">Inventory</a>
+    <a href="/uniparcel/management/attendance" class="">Attendance</a>
+    <a href="/uniparcel/management/payroll" class="">Payroll</a>
+    <a href="/uniparcel/management/announcements" class="">Announcements</a>
+    <a href="/uniparcel/management/reports" class="">Reports</a>
+    <a href="/uniparcel/management/users" class="active">User Accounts</a>
+    <a href="/uniparcel/notices" class="">Notices</a>
+  </nav>
+  <div class="sidebar-bottom">
+    <div class="sidebar-links">
+      <a href="/uniparcel/account/password">Change Password</a>
+      <a href="/uniparcel/logout">Log Out</a>
+    </div>
+    <div class="side-user">
+      <span class="avatar">AA</span>
+      <div><div class="name">Adly Azamin</div><div class="role">UniParcel Management</div></div>
+    </div>
+  </div>
+</aside>
+
+  <div class="main">
+    <div class="topbar">
+  <div>
+    <h1>User Accounts</h1>
+    <div class="sub">Create accounts and control access</div>
+  </div>
+  <div class="topbar-right">
+    
+    <span class="avatar" title="Adly Azamin">AA</span>
+  </div>
+</div>
+
+    <div class="content">
+      
+
+
+
+
+      <div class="grid grid-side-main">
+        <div class="card card-pad">
+          <h2 class="card-title">Create user account</h2>
+          <p class="small muted">Student accounts get a student profile; staff and management accounts get a position.</p>
+          <form method="post" action="/uniparcel/management/users">
+            <input type="hidden" name="action" value="create">
+            <div class="form-group"><label for="username">Username</label><input type="text" id="username" name="username" placeholder="Example: student5" required></div>
+            <div class="form-group"><label for="password">Temporary password</label><input type="password" id="password" name="password" minlength="8" required><div class="help">At least 8 characters. The user can change it later.</div></div>
+            <div class="form-group"><label for="userRole">Role</label>
+              <select id="userRole" name="role" required>
+                <option value="STUDENT">Student</option>
+                <option value="STAFF">Staff</option>
+                <option value="MANAGEMENT">Management</option>
+              </select>
+            </div>
+            <div class="form-group"><label for="name">Full name</label><input type="text" id="name" name="name" required></div>
+            <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" required></div>
+            <div class="form-group"><label for="phone">Phone</label><input type="text" id="phone" name="phone" placeholder="Optional"></div>
+            <div class="form-group" id="programmeGroup"><label for="programme">Programme</label><input type="text" id="programme" name="programme" placeholder="Example: Bachelor of Computer Science"></div>
+            <div class="form-group hidden" id="positionGroup"><label for="position">Position</label><input type="text" id="position" name="position" placeholder="Example: Counter Staff"></div>
+            <button type="submit" class="btn btn-block">Create Account</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <div class="card-pad" style="padding-bottom:0;"><div class="card-head"><div><h2 class="card-title">All user accounts (11)</h2><div class="card-sub">Disable an account to block sign in without deleting its records</div></div></div></div>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Username</th><th>Name</th><th>Role</th><th>Email</th><th>Status</th><th>Action</th></tr></thead>
+              <tbody>
+              
+                <tr>
+                  <td class="strong">student1</td>
+                  <td>Aina Nabila</td>
+                  <td><span class="audience-badge">STUDENT</span></td>
+                  <td class="muted">aina.nabila@unisza.edu.my</td>
+                  <td><span class="status status-active">ACTIVE</span></td>
+                  <td>
+                    
+                      
+                      
+                        <form class="inline-form" method="post" action="/uniparcel/management/users">
+                          <input type="hidden" name="action" value="status">
+                          <input type="hidden" name="userId" value="1">
+                          <input type="hidden" name="status" value="DISABLED">
+                          <button type="submit" class="btn btn-sm btn-secondary">Disable</button>
+                        </form>
+                      
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td class="strong">student2</td>
+                  <td>Muhammad Irfan</td>
+                  <td><span class="audience-badge">STUDENT</span></td>
+                  <td class="muted">m.irfan@unisza.edu.my</td>
+                  <td><span class="status status-active">ACTIVE</span></td>
+                  <td>
+                    
+                      
+                      
+                        <form class="inline-form" method="post" action="/uniparcel/management/users">
+                          <input type="hidden" name="action" value="status">
+                          <input type="hidden" name="userId" value="2">
+                          <input type="hidden" name="status" value="DISABLED">
+                          <button type="submit" class="btn btn-sm btn-secondary">Disable</button>
+                        </form>
+                      
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td class="strong">student3</td>
+                  <td>Tan Wei Ling</td>
+                  <td><span class="audience-badge">STUDENT</span></td>
+                  <td class="muted">weiling.tan@unisza.edu.my</td>
+                  <td><span class="status status-active">ACTIVE</span></td>
+                  <td>
+                    
+                      
+                      
+                        <form class="inline-form" method="post" action="/uniparcel/management/users">
+                          <input type="hidden" name="action" value="status">
+                          <input type="hidden" name="userId" value="3">
+                          <input type="hidden" name="status" value="DISABLED">
+                          <button type="submit" class="btn btn-sm btn-secondary">Disable</button>
+                        </form>
+                      
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td class="strong">student4</td>
+                  <td>Nurul Izzati</td>
+                  <td><span class="audience-badge">STUDENT</span></td>
+                  <td class="muted">nurul.izzati@unisza.edu.my</td>
+                  <td><span class="status status-active">ACTIVE</span></td>
+                  <td>
+                    
+                      
+                      
+                        <form class="inline-form" method="post" action="/uniparcel/management/users">
+                          <input type="hidden" name="action" value="status">
+                          <input type="hidden" name="userId" value="4">
+                          <input type="hidden" name="status" value="DISABLED">
+                          <button type="submit" class="btn btn-sm btn-secondary">Disable</button>
+                        </form>
+                      
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td class="strong">staff1</td>
+                  <td>Ahmad Firdaus</td>
+                  <td><span class="audience-badge">STAFF</span></td>
+                  <td class="muted">ahmad.firdaus@unisza.edu.my</td>
+                  <td><span class="status status-active">ACTIVE</span></td>
+                  <td>
+                    
+                      
+                      
+                        <form class="inline-form" method="post" action="/uniparcel/management/users">
+                          <input type="hidden" name="action" value="status">
+                          <input type="hidden" name="userId" value="5">
+                          <input type="hidden" name="status" value="DISABLED">
+                          <button type="submit" class="btn btn-sm btn-secondary">Disable</button>
+                        </form>
+                      
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td class="strong">staff2</td>
+                  <td>Nurul Huda</td>
+                  <td><span class="audience-badge">STAFF</span></td>
+                  <td class="muted">nurul.huda@unisza.edu.my</td>
+                  <td><span class="status status-active">ACTIVE</span></td>
+                  <td>
+                    
+                      
+                      
+                        <form class="inline-form" method="post" action="/uniparcel/management/users">
+                          <input type="hidden" name="action" value="status">
+                          <input type="hidden" name="userId" value="6">
+                          <input type="hidden" name="status" value="DISABLED">
+                          <button type="submit" class="btn btn-sm btn-secondary">Disable</button>
+                        </form>
+                      
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td class="strong">staff3</td>
+                  <td>Mohd Hafiz</td>
+                  <td><span class="audience-badge">STAFF</span></td>
+                  <td class="muted">mohd.hafiz@unisza.edu.my</td>
+                  <td><span class="status status-active">ACTIVE</span></td>
+                  <td>
+                    
+                      
+                      
+                        <form class="inline-form" method="post" action="/uniparcel/management/users">
+                          <input type="hidden" name="action" value="status">
+                          <input type="hidden" name="userId" value="7">
+                          <input type="hidden" name="status" value="DISABLED">
+                          <button type="submit" class="btn btn-sm btn-secondary">Disable</button>
+                        </form>
+                      
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td class="strong">staff4</td>
+                  <td>Siti Mariam</td>
+                  <td><span class="audience-badge">STAFF</span></td>
+                  <td class="muted">siti.mariam@unisza.edu.my</td>
+                  <td><span class="status status-active">ACTIVE</span></td>
+                  <td>
+                    
+                      
+                      
+                        <form class="inline-form" method="post" action="/uniparcel/management/users">
+                          <input type="hidden" name="action" value="status">
+                          <input type="hidden" name="userId" value="8">
+                          <input type="hidden" name="status" value="DISABLED">
+                          <button type="submit" class="btn btn-sm btn-secondary">Disable</button>
+                        </form>
+                      
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td class="strong">staff5</td>
+                  <td>Farid Iskandar</td>
+                  <td><span class="audience-badge">STAFF</span></td>
+                  <td class="muted">farid.iskandar@unisza.edu.my</td>
+                  <td><span class="status status-active">ACTIVE</span></td>
+                  <td>
+                    
+                      
+                      
+                        <form class="inline-form" method="post" action="/uniparcel/management/users">
+                          <input type="hidden" name="action" value="status">
+                          <input type="hidden" name="userId" value="9">
+                          <input type="hidden" name="status" value="DISABLED">
+                          <button type="submit" class="btn btn-sm btn-secondary">Disable</button>
+                        </form>
+                      
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td class="strong">staff6</td>
+                  <td>Aisyah Rahman</td>
+                  <td><span class="audience-badge">STAFF</span></td>
+                  <td class="muted">aisyah.rahman@unisza.edu.my</td>
+                  <td><span class="status status-active">ACTIVE</span></td>
+                  <td>
+                    
+                      
+                      
+                        <form class="inline-form" method="post" action="/uniparcel/management/users">
+                          <input type="hidden" name="action" value="status">
+                          <input type="hidden" name="userId" value="10">
+                          <input type="hidden" name="status" value="DISABLED">
+                          <button type="submit" class="btn btn-sm btn-secondary">Disable</button>
+                        </form>
+                      
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td class="strong">manager1</td>
+                  <td>Adly Azamin</td>
+                  <td><span class="audience-badge">MANAGEMENT</span></td>
+                  <td class="muted">adly.azamin@unisza.edu.my</td>
+                  <td><span class="status status-active">ACTIVE</span></td>
+                  <td>
+                    
+                      
+                        <span class="tiny muted">Current account</span>
+                      
+                      
+                    
+                  </td>
+                </tr>
+              
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,233 @@
+﻿
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Management Dashboard | UniParcel</title>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+  <a class="sidebar-brand" href="/uniparcel/management/dashboard">
+    <span class="logo-mark">UP</span>
+    <span><span class="name">UniParcel</span><div class="role">MANAGEMENT PANEL</div></span>
+  </a>
+  <div class="side-divider"></div>
+  <nav class="side-nav">
+    <a href="/uniparcel/management/dashboard" class="active">Dashboard</a>
+    <a href="/uniparcel/management/inventory" class="">Inventory</a>
+    <a href="/uniparcel/management/attendance" class="">Attendance</a>
+    <a href="/uniparcel/management/payroll" class="">Payroll</a>
+    <a href="/uniparcel/management/announcements" class="">Announcements</a>
+    <a href="/uniparcel/management/reports" class="">Reports</a>
+    <a href="/uniparcel/management/users" class="">User Accounts</a>
+    <a href="/uniparcel/notices" class="">Notices</a>
+  </nav>
+  <div class="sidebar-bottom">
+    <div class="sidebar-links">
+      <a href="/uniparcel/account/password">Change Password</a>
+      <a href="/uniparcel/logout">Log Out</a>
+    </div>
+    <div class="side-user">
+      <span class="avatar">AA</span>
+      <div><div class="name">Adly Azamin</div><div class="role">UniParcel Management</div></div>
+    </div>
+  </div>
+</aside>
+
+  <div class="main">
+    <div class="topbar">
+  <div>
+    <h1>Management Dashboard</h1>
+    <div class="sub">UniParcel operations overview</div>
+  </div>
+  <div class="topbar-right">
+    
+      <a class="btn btn-sm" href="/uniparcel/management/reports">Generate Report</a>
+    
+    <span class="avatar" title="Adly Azamin">AA</span>
+  </div>
+</div>
+
+    <div class="content">
+      
+
+
+
+
+      <div class="grid grid-4 mb-2">
+        <div class="stat-card"><div class="label">Total parcels</div><div class="value">10</div><div class="sub">3 currently arrived</div></div>
+        <div class="stat-card"><div class="label">Ready for collection</div><div class="value accent">3</div><div class="sub">Available for QR collection</div></div>
+        <div class="stat-card"><div class="label">Collected</div><div class="value">4</div><div class="sub">Verified handovers</div></div>
+        <div class="stat-card"><div class="label">Payroll (December 2026)</div><div class="value" style="font-size:21px;">RM 0.00</div>
+          <div class="sub">Not generated yet</div></div>
+      </div>
+
+      <div class="grid grid-main-side mb-2">
+        <div class="card card-pad">
+          <div class="card-head"><div><h2 class="card-title">Parcels received (last 7 days)</h2><div class="card-sub">Daily parcel arrivals</div></div></div>
+          <div class="bar-chart" style="height:170px;">
+            
+              <div class="bar-item">
+                <span class="bar-value">0</span>
+                <div class="bar " style="height:4px;"></div>
+                <span class="bar-label">Thu</span>
+              </div>
+            
+              <div class="bar-item">
+                <span class="bar-value">0</span>
+                <div class="bar " style="height:4px;"></div>
+                <span class="bar-label">Fri</span>
+              </div>
+            
+              <div class="bar-item">
+                <span class="bar-value">2</span>
+                <div class="bar " style="height:87px;"></div>
+                <span class="bar-label">Sat</span>
+              </div>
+            
+              <div class="bar-item">
+                <span class="bar-value">1</span>
+                <div class="bar " style="height:43px;"></div>
+                <span class="bar-label">Sun</span>
+              </div>
+            
+              <div class="bar-item">
+                <span class="bar-value">0</span>
+                <div class="bar " style="height:4px;"></div>
+                <span class="bar-label">Mon</span>
+              </div>
+            
+              <div class="bar-item">
+                <span class="bar-value">3</span>
+                <div class="bar " style="height:130px;"></div>
+                <span class="bar-label">Tue</span>
+              </div>
+            
+              <div class="bar-item">
+                <span class="bar-value">0</span>
+                <div class="bar today" style="height:4px;"></div>
+                <span class="bar-label">Wed</span>
+              </div>
+            
+          </div>
+        </div>
+        <div class="card card-pad">
+          <div class="card-head"><div><h2 class="card-title">Storage usage by zone</h2><div class="card-sub">Occupied slots out of capacity</div></div></div>
+          
+            
+            
+              
+                <div class="zone-row">
+                  <div class="flex-between"><span class="bold">Zone A</span><span class="muted">1 / 60</span></div>
+                  <div class="progress"><div class="progress-bar " style="width:2%;"></div></div>
+                </div>
+              
+                <div class="zone-row">
+                  <div class="flex-between"><span class="bold">Zone B</span><span class="muted">1 / 50</span></div>
+                  <div class="progress"><div class="progress-bar " style="width:2%;"></div></div>
+                </div>
+              
+                <div class="zone-row">
+                  <div class="flex-between"><span class="bold">Zone C</span><span class="muted">2 / 90</span></div>
+                  <div class="progress"><div class="progress-bar " style="width:2%;"></div></div>
+                </div>
+              
+                <div class="zone-row">
+                  <div class="flex-between"><span class="bold">Zone D</span><span class="muted">0 / 20</span></div>
+                  <div class="progress"><div class="progress-bar " style="width:0%;"></div></div>
+                </div>
+              
+            
+          
+        </div>
+      </div>
+
+      <div class="grid grid-main-side">
+        <div class="card card-pad">
+          <div class="card-head"><div><h2 class="card-title">Latest attendance</h2><div class="card-sub">Most recent daily records</div></div><a class="small" href="/uniparcel/management/attendance">View attendance</a></div>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Staff</th><th>Date</th><th>Clock in</th><th>Status</th></tr></thead>
+              <tbody>
+              
+                
+                
+                  
+                    <tr>
+                      <td class="strong">Aisyah Rahman</td>
+                      <td class="muted">29 Dec 2026</td>
+                      <td>08:00 AM</td>
+                      <td><span class="status status-present">PRESENT</span></td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="strong">Farid Iskandar</td>
+                      <td class="muted">29 Dec 2026</td>
+                      <td>08:00 AM</td>
+                      <td><span class="status status-present">PRESENT</span></td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="strong">Siti Mariam</td>
+                      <td class="muted">29 Dec 2026</td>
+                      <td>08:01 AM</td>
+                      <td><span class="status status-present">PRESENT</span></td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="strong">Mohd Hafiz</td>
+                      <td class="muted">29 Dec 2026</td>
+                      <td>08:22 AM</td>
+                      <td><span class="status status-late">LATE</span></td>
+                    </tr>
+                  
+                
+              
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card card-pad">
+          <div class="card-head"><div><h2 class="card-title">Pending actions</h2><div class="card-sub">Items to review</div></div></div>
+          
+            
+            
+              
+                <a class="pending-item" href="/uniparcel/management/inventory">
+                  <div class="title">2 parcels not yet assigned</div>
+                  <div class="link">Open inventory</div>
+                </a>
+              
+                <a class="pending-item" href="/uniparcel/management/payroll">
+                  <div class="title">December payroll not generated yet</div>
+                  <div class="link">Open payroll</div>
+                </a>
+              
+                <a class="pending-item" href="/uniparcel/management/announcements">
+                  <div class="title">1 announcement saved as draft</div>
+                  <div class="link">Open announcements</div>
+                </a>
+              
+            
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+

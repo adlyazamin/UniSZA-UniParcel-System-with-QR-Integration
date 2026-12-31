@@ -1,0 +1,130 @@
+﻿
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payroll Management | UniParcel</title>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+  <a class="sidebar-brand" href="/uniparcel/management/dashboard">
+    <span class="logo-mark">UP</span>
+    <span><span class="name">UniParcel</span><div class="role">MANAGEMENT PANEL</div></span>
+  </a>
+  <div class="side-divider"></div>
+  <nav class="side-nav">
+    <a href="/uniparcel/management/dashboard" class="">Dashboard</a>
+    <a href="/uniparcel/management/inventory" class="">Inventory</a>
+    <a href="/uniparcel/management/attendance" class="">Attendance</a>
+    <a href="/uniparcel/management/payroll" class="active">Payroll</a>
+    <a href="/uniparcel/management/announcements" class="">Announcements</a>
+    <a href="/uniparcel/management/reports" class="">Reports</a>
+    <a href="/uniparcel/management/users" class="">User Accounts</a>
+    <a href="/uniparcel/notices" class="">Notices</a>
+  </nav>
+  <div class="sidebar-bottom">
+    <div class="sidebar-links">
+      <a href="/uniparcel/account/password">Change Password</a>
+      <a href="/uniparcel/logout">Log Out</a>
+    </div>
+    <div class="side-user">
+      <span class="avatar">AA</span>
+      <div><div class="name">Adly Azamin</div><div class="role">UniParcel Management</div></div>
+    </div>
+  </div>
+</aside>
+
+  <div class="main">
+    <div class="topbar">
+  <div>
+    <h1>Payroll Management</h1>
+    <div class="sub">Monthly salary and payroll records</div>
+  </div>
+  <div class="topbar-right">
+    
+    <span class="avatar" title="Adly Azamin">AA</span>
+  </div>
+</div>
+
+    <div class="content">
+      
+
+
+
+
+
+      <div class="card card-pad mb-2">
+        <div class="flex-between flex-wrap">
+          <form method="get" action="/uniparcel/management/payroll" class="search-row">
+            <div class="form-group">
+              <label for="payrollMonth">Payroll month</label>
+              <input type="month" id="payrollMonth" name="month" value="2026-12">
+            </div>
+            <button type="submit" class="btn">View Month</button>
+          </form>
+          <div class="flex flex-wrap">
+            <span class="audience-badge">December 2026</span>
+            
+            
+            <span class="status status-arrived">Not generated</span>
+            <a class="btn btn-secondary btn-sm" href="/uniparcel/management/payroll/salary">Manage Salary Details</a>
+            
+              <form class="inline-form" method="post" action="/uniparcel/management/payroll">
+                <input type="hidden" name="action" value="generate">
+                <input type="hidden" name="monthValue" value="12">
+                <input type="hidden" name="yearValue" value="2026">
+                <button type="submit" class="btn btn-sm">Generate Payroll</button>
+              </form>
+            
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-4 mb-2">
+        <div class="stat-card"><div class="label">Gross pay</div><div class="value" style="font-size:21px;">RM 0.00</div><div class="sub">Basic pay, overtime and allowances</div></div>
+        <div class="stat-card"><div class="label">Overtime pay</div><div class="value" style="font-size:21px;">RM 0.00</div><div class="sub">Calculated from attendance overtime</div></div>
+        <div class="stat-card"><div class="label">Deductions</div><div class="value" style="font-size:21px;">RM 0.00</div><div class="sub">Prototype rule: 5% of basic pay</div></div>
+        <div class="stat-card"><div class="label">Net pay</div><div class="value accent" style="font-size:21px;">RM 0.00</div><div class="sub">0 payroll record(s)</div></div>
+      </div>
+
+      <div class="card">
+        <div class="card-pad" style="padding-bottom:0;">
+          <div class="card-head"><div><h2 class="card-title">Payroll register - December 2026</h2><div class="card-sub">Review every row before finalising the payroll</div></div></div>
+        </div>
+        <div class="table-wrap">
+          <table class="table">
+            <thead><tr><th>Staff</th><th>Base salary</th><th>Overtime pay</th><th>Allowances</th><th>Deductions</th><th>Net pay</th><th>Status</th><th>Generated</th></tr></thead>
+            <tbody>
+            
+              
+                <tr><td colspan="8" class="empty-state">No payroll records for December 2026. Select Generate Payroll to create a draft for every active staff member.</td></tr>
+              
+              
+            
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="info-box mt-2">
+        <strong>Payroll rule</strong><br>
+        Net pay = basic salary + overtime pay + allowances - deductions. Overtime pay = attendance overtime hours multiplied by the staff overtime rate. The 5% deduction is a prototype placeholder and must be confirmed with UniParcel management before FYP 2.
+      </div>
+    </div>
+  </div>
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+

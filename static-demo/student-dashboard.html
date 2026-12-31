@@ -1,0 +1,131 @@
+﻿
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Parcels | UniParcel</title>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body class="student-body">
+<div class="phone-shell">
+  <div class="accent-strip"></div>
+  <header class="mobile-header">
+  <a class="brand" href="/uniparcel/student/dashboard">
+    <span class="logo-mark">UP</span>
+    <span>UniParcel</span>
+  </a>
+  <div class="mobile-header-right">
+    <span class="campus">UniSZA</span>
+    <span class="avatar" title="Aina Nabila">AN</span>
+  </div>
+</header>
+
+  <main class="mobile-content">
+    <div class="mobile-title">Hello, Aina</div>
+    <div class="mobile-sub">Student Dashboard</div>
+    
+
+
+
+
+
+    
+      <div class="notice-banner">
+        <div class="label">Campus notice</div>
+        <div class="text">UniParcel closes at 4:30 PM on Friday</div>
+      </div>
+    
+
+    <div class="section-title">Quick actions</div>
+    <div class="quick-grid">
+      <a class="quick-card" href="#parcels"><div class="q-title">My Parcels</div><div class="q-sub">2 ready for collection</div></a>
+      <a class="quick-card accent" href="/uniparcel/student/qr"><div class="q-title">Collection QR</div><div class="q-sub">View active QR</div></a>
+    </div>
+
+    <div id="parcels" class="flex-between" style="margin-bottom:8px;">
+      <div class="section-title" style="margin:0;">My Parcels (3)</div>
+      <span class="small muted">2 ready</span>
+    </div>
+    <div class="filter-pills">
+      <span class="pill active">All</span>
+      <span class="pill">Ready</span>
+      <span class="pill">Collected</span>
+    </div>
+
+    
+      
+      
+        
+          <div class="parcel-card ready">
+            <div class="row">
+              <div class="tracking">UP-2401-0774</div>
+              <span class="status status-ready">Ready</span>
+            </div>
+            <div class="meta">PosLaju &nbsp;|&nbsp; Zone B, Shelf 1</div>
+            
+              
+                <div class="actions">
+                  <a class="btn btn-sm" href="/uniparcel/student/select?pick=2">Add to QR</a>
+                  <span class="tiny muted">Select for QR collection</span>
+                </div>
+              
+              
+              
+            
+          </div>
+        
+          <div class="parcel-card ready">
+            <div class="row">
+              <div class="tracking">UP-2401-0891</div>
+              <span class="status status-ready">Ready</span>
+            </div>
+            <div class="meta">J&amp;T Express &nbsp;|&nbsp; Zone A, Shelf 1</div>
+            
+              
+                <div class="actions">
+                  <a class="btn btn-sm" href="/uniparcel/student/select?pick=1">Add to QR</a>
+                  <span class="tiny muted">Select for QR collection</span>
+                </div>
+              
+              
+              
+            
+          </div>
+        
+          <div class="parcel-card ">
+            <div class="row">
+              <div class="tracking">UP-2312-0452</div>
+              <span class="status status-collected">Collected</span>
+            </div>
+            <div class="meta">Ninja Van &nbsp;|&nbsp; Zone A, Shelf 1</div>
+            
+              
+              
+                <div class="tiny muted" style="margin-top:10px;">Collected on 18 Dec 2026, 10:42 AM</div>
+              
+              
+            
+          </div>
+        
+      
+    
+  </main>
+  
+<nav class="bottom-nav">
+  <a href="/uniparcel/student/dashboard" class="active">Parcels</a>
+  <a href="/uniparcel/student/select" class="">QR</a>
+  <a href="/uniparcel/notices" class="">Notices</a>
+  <a href="/uniparcel/account/password" class="">Profile</a>
+</nav>
+
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+

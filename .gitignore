@@ -1,0 +1,28 @@
+# Build output
+target/
+*.war
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.classpath
+.project
+
+# Logs
+*.log
+logs/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Local database dumps
+*.sql.bak
+mysql-data/
+
+# Python test cache
+__pycache__/
+*.pyc

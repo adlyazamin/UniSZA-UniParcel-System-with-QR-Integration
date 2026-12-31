@@ -1,0 +1,82 @@
+﻿
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Select Parcels | UniParcel</title>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body class="student-body">
+<div class="phone-shell">
+  <div class="accent-strip"></div>
+  <div class="back-header">
+    <a class="back-btn" href="/uniparcel/student/dashboard">&lt;</a>
+    <h1>Select Parcels</h1>
+    <span class="small muted">QR</span>
+  </div>
+  <main class="mobile-content">
+    
+
+
+
+
+    <p class="small muted">Choose the parcels you want to collect. One QR code will be created for all selected parcels.</p>
+
+    
+      
+      
+        <form method="post" action="/uniparcel/student/select" id="selectForm">
+          <div class="section-title">Ready for collection (2)</div>
+          
+            <div class="select-card ">
+              <input type="checkbox" name="parcelIds" value="1" id="parcel1" >
+              <label for="parcel1">
+                <div class="tracking">UP-2401-0891</div>
+                <div class="meta">J&amp;T Express</div>
+                <div class="location">Location: Zone A, Shelf 1</div>
+                <div class="tiny muted">Arrived 26 Dec 2026</div>
+              </label>
+            </div>
+          
+            <div class="select-card ">
+              <input type="checkbox" name="parcelIds" value="2" id="parcel2" >
+              <label for="parcel2">
+                <div class="tracking">UP-2401-0774</div>
+                <div class="meta">PosLaju</div>
+                <div class="location">Location: Zone B, Shelf 1</div>
+                <div class="tiny muted">Arrived 26 Dec 2026</div>
+              </label>
+            </div>
+          
+          <div class="info-box">
+            <strong>How it works</strong><br>
+            Show the generated QR code to UniParcel staff. Staff will scan it and confirm the handover in person. Bring your student ID card.
+          </div>
+          <div class="fixed-footer" style="margin:18px -18px -24px;">
+            <div style="font-size:13px;font-weight:700;"><span id="selectedCount">0 parcels selected</span></div>
+            <div class="small muted" style="margin:2px 0 10px;">Collection QR will include all selected parcels.</div>
+            <button type="submit" class="btn btn-block" id="generateQrBtn" disabled>Generate Collection QR</button>
+          </div>
+        </form>
+      
+    
+  </main>
+  
+<nav class="bottom-nav">
+  <a href="/uniparcel/student/dashboard" class="">Parcels</a>
+  <a href="/uniparcel/student/select" class="active">QR</a>
+  <a href="/uniparcel/notices" class="">Notices</a>
+  <a href="/uniparcel/account/password" class="">Profile</a>
+</nav>
+
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+

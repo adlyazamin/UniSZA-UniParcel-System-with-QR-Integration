@@ -1,0 +1,10 @@
+<header class="mobile-header">
+  <a class="brand" href="${ctx}/student/dashboard">
+    <span class="logo-mark">UP</span>
+    <span>UniParcel</span>
+  </a>
+  <div class="mobile-header-right">
+    <span class="campus">UniSZA</span>
+    <span class="avatar" title="${sessionScope.user.displayName}">${sessionScope.user.initials}</span>
+  </div>
+</header>

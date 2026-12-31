@@ -1,0 +1,61 @@
+﻿
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | UniParcel</title>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body class="auth-page">
+<div class="auth-top-strip"></div>
+<div class="auth-wrap">
+  <div class="auth-header">
+    <span class="brand"><span class="logo-mark">UP</span><span>UniParcel</span></span>
+    <span class="campus">UniSZA</span>
+  </div>
+  
+
+
+
+
+  <div class="login-card">
+    <div class="avatar-mark">UP</div>
+    <h1>Welcome to UniParcel</h1>
+    <p class="subtitle">Sign in to manage parcels, QR collection and daily operations.</p>
+    <form method="post" action="/uniparcel/login" autocomplete="off">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" value="" placeholder="Enter your username" required autofocus>
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+      </div>
+      <div class="flex-between" style="margin:4px 0 14px;">
+        <span class="small muted">Accounts are created by UniParcel management.</span>
+      </div>
+      <button type="submit" class="btn btn-block">Sign In</button>
+    </form>
+    <div class="role-chips">
+      <span class="chip">Student</span><span class="chip">Staff</span><span class="chip">Management</span>
+    </div>
+    <div class="demo-box">
+      <strong>Demo accounts</strong>
+      <div class="demo-grid">
+        <span>Student: student1 / student123</span>
+        <span>Staff: staff1 / staff123</span>
+        <span>Student: student2 / student123</span>
+        <span>Management: manager1 / manager123</span>
+      </div>
+    </div>
+  </div>
+  <div class="auth-footer">UniParcel System with QR Integration<br>Final Year Project Prototype</div>
+</div>
+</body>
+</html>
+
